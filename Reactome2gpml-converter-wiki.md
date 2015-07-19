@@ -4,6 +4,10 @@ This converter is used to convert Reactome pathways to the GPML format for shari
 
 Current Release : Version 53 [July 2, 2015]
 
+WikiPathways users can use the Reactome collection in their analysis in PathVisio. They also help add missing knowledge to the Reactome pathways.
+
+All edits made to Reactome pathways on WikiPathways will be collected and provided to the Reactome team before the next release of Reactome for consideration by their internal curators.
+
 ***
 
 Reactome Release schedule :
