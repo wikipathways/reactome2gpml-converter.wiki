@@ -1,1 +1,2 @@
-soon to follow
+In order to run the converter on the command line, the converter first has to be build as an executable jar file.
+This can be either done from Linux (by using ant to build the jar with the build.xml file), or from Windows using ant on a Linux server. After the jar file has been created (last running version is located here), use a command line tool that is suitable for Linux commands (such as Git Bash).
