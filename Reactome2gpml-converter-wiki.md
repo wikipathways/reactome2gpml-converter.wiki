@@ -1,19 +1,15 @@
 This converter is used to convert Reactome pathways to the GPML format for sharing in WikiPathways.
 
+WikiPathways users can use the Reactome collection in their analysis in PathVisio. 
+
 [Visit the Reactome portal at WikiPathways](http://wikipathways.org/index.php/Portal:Reactome)
 
-Current Release : Version 53 [July 2, 2015]
-
-WikiPathways users can use the Reactome collection in their analysis in PathVisio. They also help add missing knowledge to the Reactome pathways.
-
-All edits made to Reactome pathways on WikiPathways will be collected and provided to the Reactome team before the next release of Reactome for consideration by their internal curators.
+Users can also help point out missing knowledge in the Reactome pathways. All edits made to Reactome pathways in WikiPathways are automatically collected in the history of the pathway. The changes will be considered before we upload a new version of Reactome pathway. We will also provide the internal curators of Reactome with information from these edits.
 
 ***
 
-Reactome Release schedule :
+Reactome Release schedule : A release is expected every 3 months.
+More news from Reactome can be found at: https://reactome.org/about/news 
 
-http://www.reactome.org/category/reactome-announcement/  
-A release is expected every 3 months.
-
-Following a Reactome release, the Reactome portal at WikiPathways will be updated within a week.
+Following a Reactome release, the Reactome portal at WikiPathways will be updated a.s.a.p..
 
