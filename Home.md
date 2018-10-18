@@ -2,6 +2,7 @@ Welcome to the reactome2gpml-converter wiki!
 
 
 This converter is used to convert Reactome pathways to the GPML format for sharing in WikiPathways.
+Please check out the guide to build and run the converter from the command line.
 
 WikiPathways users can use the Reactome collection in their analysis in PathVisio. 
 
